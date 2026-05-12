@@ -1,0 +1,41 @@
+@ComputersAPI_HostAddress = http://localhost:5032
+
+GET {{ComputersAPI_HostAddress}}/api/pcs
+Accept: application/json
+
+###
+
+GET {{ComputersAPI_HostAddress}}/api/pcs/1/components
+Accept: application/json
+
+###
+
+POST {{ComputersAPI_HostAddress}}/api/pcs
+Content-Type: application/json
+
+{
+  "name": "Gaming Beast X",
+  "weight": 12.5,
+  "warranty": 36,
+  "createdAt": "2026-05-08T09:00:00",
+  "stock": 5
+}
+
+###
+
+PUT {{ComputersAPI_HostAddress}}/api/pcs/1
+Content-Type: application/json
+
+{
+  "name": "Gaming Beast X",
+  "weight": 12.5,
+  "warranty": 36,
+  "createdAt": "2026-05-08T09:00:00",
+  "stock": 5
+}
+
+###
+
+DELETE {{ComputersAPI_HostAddress}}/api/pcs/1
+
+###
